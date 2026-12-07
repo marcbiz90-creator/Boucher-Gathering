@@ -3,88 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6f0">
-  <meta name="description" content="Stack & Bun — fresh burgers, loaded fries, pizzas and shakes.">
-  <title>Stack & Bun | Fast-Food Menu</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
+  <meta name="theme-color" content="#171c2b">
+  <meta name="description" content="Boucher Family Catering serves BBQ, burgers, fries and poutine across Northern New Brunswick.">
+  <title>Boucher Family Catering | Northern New Brunswick</title>
   <link rel="stylesheet" href="../css/style.css">
   <script>document.documentElement.classList.add('js-enabled');</script>
   <script src="../js/app.js" defer></script>
 </head>
 <body>
-<div class="page-shell">
-  <header class="site-header">
-    <a class="brand" href="../index.html" aria-label="Stack & Bun home">
-      <span class="brand-mark" aria-hidden="true">S</span>
-      <span>Stack <span class="brand-light">&amp; Bun</span></span>
-    </a>
-    <nav class="header-nav" aria-label="Main navigation">
-      <a class="text-link" href="#menu">Menu</a>
-      <a class="language-switch" href="../fr/index.html" lang="fr">FR <span aria-hidden="true">→</span></a>
-    </nav>
-  </header>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Boucher Family Catering home"><span class="brand-mark brand-burger" aria-hidden="true">🍔</span><span><strong>BOUCHER</strong> <span class="brand-light">FAMILY CATERING</span></span></a>
+      <nav class="header-nav" aria-label="Main navigation"><a class="text-link" href="#menu">Menu</a><a class="text-link" href="#packages">Packages</a><a class="text-link" href="#events">Events</a><a class="language-switch" href="../fr/index.html" lang="fr">FR →</a></nav>
+    </header>
 
-  <main>
-    <section class="hero inner-hero" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> FAST · FRESH · FLAVORFUL</p>
-        <h1 id="hero-title">Big bites for <em>big appetites.</em></h1>
-        <p class="hero-description">Smash burgers, crispy sides and sweet shakes — made hot and served fast.</p>
-        <a class="button button-primary" href="#menu">Build your meal <span aria-hidden="true">→</span></a>
-        <p class="hero-footnote">Open daily <span>·</span> 11 am–11 pm <span>·</span> Dine-in &amp; takeout</p>
-      </div>
+    <main>
+      <section class="hero inner-hero" aria-labelledby="hero-title">
+        <div class="hero-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> HUNGRY? WE’VE GOT THIS.</p><h1 id="hero-title">Homemade taste.<br><em>Family service.</em></h1><p class="hero-description">Smoked BBQ, smash burgers and hot fast-food favorites — served fresh for your family reunion, tournament or community event.</p><a class="button button-primary" href="#menu">Explore the menu →</a><p class="hero-footnote">Northern New Brunswick <span>·</span> Catering &amp; food truck</p></div>
+        <figure class="food-visual reveal"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Fresh BBQ grilled over an open flame" fetchpriority="high"><span class="image-shade" aria-hidden="true"></span><figcaption class="photo-caption"><span class="caption-dot" aria-hidden="true"></span> Homemade taste · Family service</figcaption><span class="image-stamp" aria-hidden="true">BFC<br><small>EST. FAMILY</small></span></figure>
+      </section>
 
-      <figure class="food-visual reveal">
-        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="A stacked cheeseburger with fries" fetchpriority="high">
-        <span class="image-shade" aria-hidden="true"></span>
-        <span class="steam steam-one" aria-hidden="true"></span>
-        <span class="steam steam-two" aria-hidden="true"></span>
-        <span class="steam steam-three" aria-hidden="true"></span>
-        <figcaption class="photo-caption"><span class="caption-dot" aria-hidden="true"></span> Hot off the grill · Fait sur place</figcaption>
-        <span class="image-stamp" aria-hidden="true">S&amp;B<br><small>EST. 2026</small></span>
-      </figure>
-    </section>
+      <section class="occasions-section reveal" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> FROM THE GRILL</p><h2 id="menu-title">Built for <em>big appetites.</em></h2></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Smash cheeseburger" loading="lazy"></div><div class="service-copy"><span class="card-number">01 · BURGERS</span><h3>Smash &amp; Stack</h3><p>Double-seared patties, melted cheese and classic toppings on a toasted bun.</p><p class="menu-example"><strong>Popular picks</strong> Classic Smash — $9.99 · Bacon BBQ — $12.49</p></div></article>
+          <article class="service-card"><div class="service-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Smoked BBQ ribs" loading="lazy"></div><div class="service-copy"><span class="card-number">02 · BBQ</span><h3>Smoke &amp; Sizzle</h3><p>Tender BBQ favorites, slow-smoked with a sweet and smoky house glaze.</p><p class="menu-example"><strong>Popular picks</strong> Pulled Pork — $13.99 · BBQ Ribs — $16.99</p></div></article>
+          <article class="service-card"><div class="service-image"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Golden French fries" loading="lazy"></div><div class="service-copy"><span class="card-number">03 · SIDES</span><h3>Fries &amp; Poutine</h3><p>Golden fries, cheese curds and hot gravy — simple, local and satisfying.</p><p class="menu-example"><strong>Popular picks</strong> Classic Poutine — $7.49 · Loaded Fries — $8.99</p></div></article>
+          <article class="service-card"><div class="service-image"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Cold chocolate milkshake" loading="lazy"></div><div class="service-copy"><span class="card-number">04 · SWEETS</span><h3>Shakes &amp; Treats</h3><p>Cold, creamy finishes for hot summer days and memorable family gatherings.</p><p class="menu-example"><strong>Popular picks</strong> Chocolate Shake — $5.49 · Berry Blast — $5.99</p></div></article>
+        </div>
+      </section>
 
-    <section class="occasions-section reveal" id="menu" aria-labelledby="menu-title">
-      <div class="section-heading">
-        <p class="eyebrow"><span class="eyebrow-line"></span> TODAY'S FAVORITES</p>
-        <h2 id="menu-title">Pick your <em>craving.</em></h2>
-      </div>
+      <section class="package-section reveal" id="packages" aria-labelledby="packages-title">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> FEED THE WHOLE CREW</p><h2 id="packages-title">Event <em>packages.</em></h2></div>
+        <div class="package-grid">
+          <article class="package-card"><span class="card-number">QUICK LUNCH</span><h3>The Match Break</h3><p>One smash burger, fries and fountain drink.</p><strong class="package-price">$14.99</strong></article>
+          <article class="package-card package-featured"><span class="card-number">MOST POPULAR</span><h3>The Family Reunion</h3><p>BBQ plates, poutine, garden salad and drinks.</p><strong class="package-price">From $24.99</strong></article>
+          <article class="package-card"><span class="card-number">CROWD FEEDER</span><h3>The Community Grill</h3><p>Customized BBQ buffet for tournaments and community events.</p><strong class="package-price">Request a quote</strong></article>
+        </div>
+      </section>
 
-      <div class="service-grid">
-        <article class="service-card">
-          <div class="service-image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Classic cheeseburger" loading="lazy"></div>
-          <div class="service-copy"><span class="card-number">01 · BURGERS</span><h3>Smash Classics</h3><p>Two seared patties, melty cheese and signature sauce on a toasted bun.</p><p class="menu-example"><strong>Popular picks</strong> Classic Smash — $9.99 · Bacon BBQ — $12.49</p></div>
-        </article>
+      <section class="occasions-section reveal" id="events" aria-labelledby="events-title">
+        <div class="section-heading"><p class="eyebrow"><span class="eyebrow-line"></span> WE COME TO YOU</p><h2 id="events-title">Made for <em>every gathering.</em></h2></div>
+        <div class="welcome-services"><span>Family reunions</span><span>Hockey tournaments</span><span>Corporate lunches</span><span>Community events</span><span>Private celebrations</span></div>
+        <div class="service-contact"><div><p class="eyebrow"><span class="eyebrow-line"></span> LET’S PLAN YOUR EVENT</p><h2>Good food <em>brings people together.</em></h2><p>Tell us your date, location and crowd size.</p></div><p class="contact-note">boucherfamily.ca · Northern New Brunswick</p></div>
+      </section>
+    </main>
 
-        <article class="service-card">
-          <div class="service-image"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Golden loaded fries" loading="lazy"></div>
-          <div class="service-copy"><span class="card-number">02 · SIDES</span><h3>Crispy &amp; Loaded</h3><p>Golden fries and crunchy bites made for dipping, sharing or stealing.</p><p class="menu-example"><strong>Popular picks</strong> Truffle Fries — $5.99 · Cheese Bites — $6.49</p></div>
-        </article>
-
-        <article class="service-card">
-          <div class="service-image"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Freshly baked pepperoni pizza" loading="lazy"></div>
-          <div class="service-copy"><span class="card-number">03 · PIZZA</span><h3>Slice &amp; Share</h3><p>Hot, hand-tossed pies topped generously and baked until perfectly bubbly.</p><p class="menu-example"><strong>Popular picks</strong> Pepperoni — $13.99 · Garden Heat — $14.49</p></div>
-        </article>
-
-        <article class="service-card">
-          <div class="service-image"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Chocolate milkshake" loading="lazy"></div>
-          <div class="service-copy"><span class="card-number">04 · SHAKES</span><h3>Sweet Finishes</h3><p>Thick, cold shakes blended with premium ice cream and playful toppings.</p><p class="menu-example"><strong>Popular picks</strong> Chocolate — $5.49 · Berry Blast — $5.99</p></div>
-        </article>
-      </div>
-
-      <div class="service-contact">
-        <div><p class="eyebrow"><span class="eyebrow-line"></span> FEELING HUNGRY?</p><h2>Ready for <em>a feast?</em></h2><p>Add fries and a shake to turn any burger into a combo.</p></div>
-        <p class="contact-note">Order at the counter · Open 11 am–11 pm · Delivery available</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">S</span><span>Stack <span class="brand-light">&amp; Bun</span></span></a>
-    <span>Fast food · Big flavor</span>
-    <a class="back-top" href="#top" aria-label="Back to top">↑</a>
-  </footer>
-</div>
+    <footer class="site-footer"><a class="brand footer-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">🍔</span><span><strong>BOUCHER</strong> <span class="brand-light">FAMILY CATERING</span></span></a><span>Homemade taste · Family service · Memorable gatherings</span></footer>
+  </div>
 </body>
 </html>
